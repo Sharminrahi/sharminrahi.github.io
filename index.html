@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sharmin Akhter · Research Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+<div class="page">
+  <nav aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#research">Research</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" class="theme" type="button" aria-label="Switch light or dark mode">◐</button>
+  </nav>
+
+  <header class="title">
+    <h1>Sharmin Akhter</h1>
+    <p class="byline">Mathematical Physics · Data Science · Reliable AI</p>
+    <p class="intro">
+      Researcher working at the intersection of rigorous mathematics and language model evaluation.
+      I combine training in mathematical physics with hands-on experience in machine learning and data systems.
+    </p>
+    <div class="links">
+      <a class="btn primary" href="#research">Research focus</a>
+      <a class="btn" href="files/cv.pdf" download>Download CV</a>
+      <a class="btn" href="https://github.com/Sharminrahi" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <div>
+      <div class="interest">
+        <h3>Bio</h3>
+        <p>
+          I am a researcher with a dual background in mathematical physics and data science.
+          My master’s thesis focused on marginally outer trapped surfaces in Reissner–Nordström spacetime,
+          giving me a strong foundation in formal mathematical reasoning and general relativity.
+          Building on this foundation, I completed an M.Sc. in Data Science (GPA 4.00/4.00) and have been
+          exploring the reliability of large language models on carefully constructed true and false
+          mathematical statements. I am particularly interested in questions of trustworthy evaluation,
+          sycophancy, and rigorous mathematical reasoning with language models.
+        </p>
+      </div>
+
+      <div class="interest">
+        <h3>Primary Research Area</h3>
+        <p>
+          <strong>Reliable Mathematical Reasoning and Evaluation of Language Models.</strong>
+          I study how language models handle formal mathematical content, with a focus on designing
+          domain-grounded evaluations, understanding sycophantic behaviour on well-posed but false statements,
+          and using expertise from mathematical physics to create meaningful benchmarks.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div>
+      <div class="interest">
+        <h3>Research Areas</h3>
+        <p>
+          Reliable evaluation of language models on formal and mathematical content ·
+          Sycophancy and failure modes in mathematical reasoning with LLMs ·
+          Mathematical physics (general relativity, black holes, marginally outer trapped surfaces) ·
+          Synthetic data generation and generative models ·
+          Data governance, quality, and trustworthy data systems
+        </p>
+      </div>
+
+      <div class="interest">
+        <h3>Research Interests</h3>
+        <p>
+          Designing controlled true/false and proof-oriented evaluations grounded in real mathematical domains
+          (especially general relativity); understanding when and why language models accept or reject carefully
+          constructed false mathematical statements; bridging rigorous mathematical training with modern methods
+          for evaluating and improving language model reliability; high-quality synthetic data for evaluation
+          and privacy-preserving applications; practical aspects of deploying reliable data and AI systems.
+        </p>
+      </div>
+
+      <div class="interest">
+        <h3>Current focus</h3>
+        <p>
+          Independent research on testing language models with true and false statements drawn from general relativity
+          (MOTS, Reissner–Nordström spacetime, black hole geometry). The project includes a controlled dataset,
+          evaluation pipeline, interactive testing tool, and analysis of failure modes related to sycophancy
+          and formal reasoning.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div>
+      <div class="row">
+        <span class="y">2023</span>
+        <p>
+          M.Sc. in Data Science
+          <small>Memorial University of Newfoundland · GPA 4.00/4.00</small>
+          <small>Relevant coursework: Deep Learning &amp; AI, Practical Machine Learning, Statistical Exploration of Data, Data Management, Database Systems, AI Ethics and Safety</small>
+        </p>
+      </div>
+      <div class="row">
+        <span class="y">2021</span>
+        <p>
+          M.Sc. in Mathematics (Mathematical Physics)
+          <small>Memorial University of Newfoundland · GPA 3.50/4.00</small>
+          <small>Thesis: Marginally Outer Trapped Surfaces in Reissner–Nordström Spacetime</small>
+        </p>
+      </div>
+      <div class="row">
+        <span class="y">2016</span>
+        <p>
+          M.Sc. in Applied Mathematics
+          <small>University of Chittagong · GPA 4.00/4.00</small>
+        </p>
+      </div>
+      <div class="row">
+        <span class="y">2014</span>
+        <p>
+          B.Sc. in Mathematics
+          <small>University of Chittagong · GPA 3.58/4.00</small>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Selected projects</h2>
+    <div>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" aria-pressed="true" data-f="all">All</button>
+        <button type="button" aria-pressed="false" data-f="research">Research</button>
+        <button type="button" aria-pressed="false" data-f="ml">Machine learning</button>
+        <button type="button" aria-pressed="false" data-f="data">Data engineering</button>
+      </div>
+
+      <div class="proj" data-t="research">
+        <h3>Testing Language Models on True/False Statements from General Relativity</h3>
+        <p>
+          Independent research project evaluating the reliability of large language models on carefully constructed
+          true and false statements drawn from general relativity (black holes, MOTS, Reissner–Nordström spacetime).
+          Includes a controlled dataset, full evaluation pipeline, interactive testing tool, and analysis of failure modes
+          related to mathematical reasoning and sycophancy.
+        </p>
+        <div class="chips">
+          <span>LLM Evaluation</span>
+          <span>Mathematical Reasoning</span>
+          <span>General Relativity</span>
+          <span>Python</span>
+        </div>
+        <a href="https://github.com/Sharminrahi" target="_blank" rel="noopener">View on GitHub</a>
+      </div>
+
+      <div class="proj" data-t="ml">
+        <h3>Synthetic Transaction Data with Diffusion Models</h3>
+        <p>
+          Research on generating synthetic transaction data using diffusion models and validating statistical quality
+          against real datasets. Conducted as Research Associate (Data Science) at Memorial University.
+        </p>
+        <div class="chips">
+          <span>Diffusion Models</span>
+          <span>PyTorch / TensorFlow</span>
+          <span>Synthetic Data</span>
+        </div>
+      </div>
+
+      <div class="proj" data-t="data">
+        <h3>AWS Data Lake Pipeline (PySpark + Terraform)</h3>
+        <p>
+          Production-grade PySpark ETL pipeline on AWS EMR with medallion architecture (bronze/silver/gold),
+          multi-stage data validation, and full infrastructure provisioned with Terraform.
+        </p>
+        <div class="chips">
+          <span>PySpark</span>
+          <span>AWS</span>
+          <span>Terraform</span>
+          <span>Medallion Architecture</span>
+        </div>
+      </div>
+
+      <div class="proj" data-t="data">
+        <h3>Bank of Canada Financial Markets Analytics</h3>
+        <p>
+          Automated analytical workflows on Bank of Canada Valet API data covering yield curve construction,
+          spread analysis, term premium modeling, and realized volatility. Includes data quality pipeline and CI/CD.
+        </p>
+        <div class="chips">
+          <span>Time Series</span>
+          <span>Python</span>
+          <span>API</span>
+          <span>CI/CD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Selected experience</h2>
+    <div>
+      <div class="row">
+        <span class="y">2024–Present</span>
+        <p>
+          Data Leader
+          <small>Nunatsiavut Government</small>
+          <small>
+            Lead data collection, validation, governance, and analytics. Design data quality frameworks,
+            performance measurement (KPIs), and privacy-aware practices. Facilitate stakeholder engagement and training.
+          </small>
+        </p>
+      </div>
+      <div class="row">
+        <span class="y">2023</span>
+        <p>
+          Research Associate (Data Science)
+          <small>Memorial University of Newfoundland</small>
+          <small>
+            Synthetic data generation with diffusion models; statistical validation, feature engineering, and reporting.
+          </small>
+        </p>
+      </div>
+      <div class="row">
+        <span class="y">2018–2021</span>
+        <p>
+          Graduate Research Assistant &amp; Teaching Assistant (Mathematics)
+          <small>Memorial University of Newfoundland</small>
+          <small>
+            Supported research in mathematical modelling and analysis; technical writing, grading, and lab supervision.
+          </small>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div>
+      <p style="margin:0 0 14px">
+        <a href="mailto:rahisharmin@gmail.com">rahisharmin@gmail.com</a>
+      </p>
+      <p class="kw" style="margin:0">
+        <a href="https://github.com/Sharminrahi" target="_blank" rel="noopener">GitHub</a>
+        &nbsp;·&nbsp;
+        <a href="files/cv.pdf" download>CV (PDF)</a>
+        &nbsp;·&nbsp;
+        Newfoundland &amp; Labrador, Canada
+      </p>
+      <p style="margin:18px 0 0; color:var(--muted); font-size:16px; max-width:52ch">
+        I am seeking PhD opportunities related to reliable mathematical reasoning,
+        language model evaluation, and trustworthy AI.
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Sharmin Akhter. Research portfolio.
+  </footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
