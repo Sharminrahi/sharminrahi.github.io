@@ -30,6 +30,7 @@ nav a:hover{color:var(--accent)}
 section{display:grid;grid-template-columns:150px 1fr;gap:0 32px;padding:34px 0;border-top:1px solid var(--rule)}
 section>h2{font:600 15px var(--sans);color:var(--muted);margin:6px 0 0}
 .interest{margin:0 0 22px}
+.interest p + p{margin-top:12px}
 .interest h3{font:600 20px var(--serif);margin:0 0 2px}
 .interest p{margin:0;color:var(--muted);max-width:60ch}
 /* Two-column research areas */
