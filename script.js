@@ -37,19 +37,46 @@
     items.forEach(function (el) { el.classList.add('in'); });
   }
 
-  /* Highlight the current section in the nav */
-  var links = document.querySelectorAll('nav a');
-  var secs = document.querySelectorAll('section[id]');
-  if ('IntersectionObserver' in window) {
-    var spy = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (e.isIntersecting) {
-          links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
-        }
+    /* Highlight the current section in the nav */
+    var links = document.querySelectorAll('nav a[href^="#"]');
+    var secs = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+    var locked = false, lockTimer;
+  
+    function setActive(id) {
+      links.forEach(function (a) {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + id);
       });
-    }, { rootMargin: '-40% 0px -55% 0px' });
-    secs.forEach(function (s) { spy.observe(s); });
-  }
+    }
+  
+    function spy() {
+      if (locked) return;
+      var line = 120; // just below the sticky nav (matches scroll-padding-top: 80px)
+      var current = null;
+      secs.forEach(function (s) {
+        if (s.getBoundingClientRect().top <= line) current = s;
+      });
+      setActive(current ? current.id : '');
+    }
+  
+    // Clicking a link underlines it immediately and pauses the spy until scrolling stops
+    links.forEach(function (a) {
+      a.addEventListener('click', function () {
+        setActive(a.getAttribute('href').slice(1));
+        locked = true;
+        clearTimeout(lockTimer);
+        lockTimer = setTimeout(function () { locked = false; }, 200);
+      });
+    });
+  
+    window.addEventListener('scroll', function () {
+      if (locked) {
+        clearTimeout(lockTimer);
+        lockTimer = setTimeout(function () { locked = false; }, 150);
+      } else {
+        spy();
+      }
+    }, { passive: true });
+    spy();
 
   /* Reading progress bar */
   var bar = document.getElementById('bar');

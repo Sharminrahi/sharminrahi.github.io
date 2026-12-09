@@ -5,7 +5,7 @@
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12171d; --surface:#1a212a; --ink:#e7ebf0; --muted:#9aa5b1; --rule:#2c3541; --accent:#7db8e3; --accent-ink:#0f1a24; --mark:#1f2b38;}}
 :root[data-theme="dark"]{--bg:#12171d; --surface:#1a212a; --ink:#e7ebf0; --muted:#9aa5b1; --rule:#2c3541; --accent:#7db8e3; --accent-ink:#0f1a24; --mark:#1f2b38;}
-html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+html{height:100%;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:inherit}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--serif);-webkit-font-smoothing:antialiased}
 a{color:var(--accent)}
@@ -32,6 +32,18 @@ section>h2{font:600 15px var(--sans);color:var(--muted);margin:6px 0 0}
 .interest{margin:0 0 22px}
 .interest h3{font:600 20px var(--serif);margin:0 0 2px}
 .interest p{margin:0;color:var(--muted);max-width:60ch}
+/* Two-column research areas */
+.research-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px 2rem;
+  padding-left: 1.2em;
+  margin: 8px 0 0;
+}
+
+.research-grid li {
+  margin: 0;
+}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 22px}
 .filters button{font:500 14px var(--sans);padding:6px 13px;border:1px solid var(--rule);background:transparent;color:var(--ink);border-radius:999px;cursor:pointer}
 .filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
@@ -92,3 +104,5 @@ nav a.active{color:var(--accent);box-shadow:0 2px 0 var(--accent)}
 @media (max-width:700px){.portrait{float:none;display:block;width:120px;height:120px;margin:0 0 20px}}
 /* Education grade */
 .row small.grade{margin-top:2px;font:500 15px var(--sans);color:var(--accent)}
+/* Give the last sections room to scroll to the top */
+#contact{min-height:60vh}
